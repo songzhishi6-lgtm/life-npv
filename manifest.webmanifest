@@ -1,0 +1,19 @@
+{
+  "name": "决策人生 · 人生性价比计算器",
+  "short_name": "决策人生",
+  "description": "用确定性算法帮你算清吃饭、出门、睡觉、上班/上课的每日人生性价比",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5F0",
+  "theme_color": "#F7F5F0",
+  "icons": [
+    {
+      "src": "./icons/app-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

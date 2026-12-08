@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://songzhishi6-lgtm.github.io/life-npv/sitemap.xml
